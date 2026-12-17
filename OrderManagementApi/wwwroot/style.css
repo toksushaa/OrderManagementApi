@@ -1,18 +1,21 @@
 /* ===== Розово-кошачья тема ===== */
 
 body {
-    background: #fff0f5 !important; /* нежно-розовый фон */
+    background: #fff0f5 !important;
     font-family: 'Segoe UI', Tahoma, sans-serif;
 }
 
-/* Навигация */
-.navbar.bg-dark {
+/* Навигация (шапка) */
+.navbar {
     background: linear-gradient(90deg, #ff6fa5, #ff8fc0) !important;
     box-shadow: 0 4px 12px rgba(255, 111, 165, 0.3);
+    padding: 10px 0;
 }
 
 .navbar-brand {
-    font-size: 1.4rem;
+    font-size: 1.5rem !important;
+    color: white !important;
+    text-decoration: none;
     letter-spacing: 1px;
 }
 
@@ -23,31 +26,22 @@ body {
 }
 .btn-primary:hover {
     background-color: #e85a90 !important;
-    border-color: #e85a90 !important;
-}
-
-.btn-warning {
-    background-color: #ffb3d1 !important;
-    border-color: #ffb3d1 !important;
-    color: #4a1c2e !important;
-}
-.btn-warning:hover {
-    background-color: #ff9ac3 !important;
-    border-color: #ff9ac3 !important;
 }
 
 .btn-outline-light {
     color: #fff !important;
     border-color: #fff !important;
+    margin-right: 10px;
 }
 .btn-outline-light:hover {
     background-color: #fff !important;
     color: #ff6fa5 !important;
 }
 
-.btn-success {
-    background-color: #ff6fa5 !important;
-    border-color: #ff6fa5 !important;
+.btn-warning {
+    background-color: #ffb3d1 !important;
+    border-color: #ffb3d1 !important;
+    color: #4a1c2e !important;
 }
 
 /* Карточки товаров */
@@ -76,31 +70,21 @@ body {
     box-shadow: 0 0 0 0.2rem rgba(255, 111, 165, 0.25);
 }
 
-/* Бейдж */
-.badge.bg-secondary {
-    background-color: #ff8fc0 !important;
-}
-
-/* Заголовки */
+/* Заголовки и бейджи */
 h1, h2, h3 {
     color: #c93f75;
 }
 
-/* Котики-украшения */
+.badge.bg-secondary {
+    background-color: #ff8fc0 !important;
+}
+
+/* Анимация котиков */
 .cat-emoji {
     display: inline-block;
     animation: purr 2s infinite ease-in-out;
 }
-
 @keyframes purr {
     0%, 100% { transform: scale(1) rotate(-3deg); }
     50%      { transform: scale(1.15) rotate(3deg); }
-}
-
-/* Ссылки */
-a {
-    color: #e85a90;
-}
-a:hover {
-    color: #c93f75;
 }

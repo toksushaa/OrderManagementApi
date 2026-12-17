@@ -11,4 +11,7 @@ public class Product
     public int SellerId { get; set; }
     public string SellerName { get; set; } = string.Empty;
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+   
+    public int DiscountPercent { get; set; } = 0;
 }

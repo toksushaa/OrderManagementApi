@@ -70,7 +70,8 @@ public class ProductsController : ControllerBase
             StockQuantity = form.StockQuantity,
             ImageUrl = imageUrl,
             SellerId = CurrentUserId,
-            SellerName = user?.Username ?? "Unknown"
+            SellerName = user?.Username ?? "Unknown",
+            DiscountPercent = form.DiscountPercent
         };
 
         _context.Products.Add(product);
@@ -99,4 +100,5 @@ public class ProductForm
     public decimal Price { get; set; }
     public int StockQuantity { get; set; }
     public IFormFile? Image { get; set; }
+    public int DiscountPercent { get; set; } = 0;
 }
